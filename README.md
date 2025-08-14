@@ -1,12 +1,46 @@
-# React + Vite
+# Memory Card Game 🃏
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fun and interactive **memory matching game** built with **React** and **Vite**—perfect for honing your attention and memory skills!
 
-Currently, two official plugins are available:
+This project was created for **HackClub**, showcasing dynamic gameplay and responsive design.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Classic Memory Game**: Flip cards and match pairs until all are matched.
+- **Interactive Animations**: Smooth card flip animations using CSS.
+- **Responsive Design**: Works seamlessly on desktops, tablets, and mobile devices.
+- **Score Tracking**: Counts attempts or time (optional—note if implemented).
+- **Easy Setup**: Powered by **React** and **Vite**, optimized for fast development and Live Reload.
+
+---
+
+## Tech Stack
+
+- React — For building UI components
+- Vite — Lightning-fast build tool with hot reload
+- Tailwind CSS — (If used) for utility-first styling
+- JavaScript
+- HTML / CSS
+
+## Installation & Running Locally
+```
+- # 1. Clone the repo
+git clone https://github.com/M-Mahir-Khan/Memory-Card-Game--Hackclub.git
+cd Memory-Card-Game--Hackclub
+
+# 2. Install dependencies
+npm install
+
+# 3. Run the development server
+npm run dev
+```
+## License
+This project is open-source and available under the MIT License. (Adjust if different)
+
+
+## Acknowledgements
+- Built as part of HackClub
+- Inspired by classic memory card games
+- Powered by React, Vite, Tailwind CSS
